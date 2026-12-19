@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Virtual Breadboard Lab](https://vbl.eproject.tech/icon.png)
+![Virtual Breadboard Lab](https://vbl.cangkir.tech/icon.png)
 
 **Simulator elektronika online gratis untuk belajar, merancang, dan menguji rangkaian listrik tanpa komponen fisik.**
 
@@ -13,7 +13,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat&logo=typescript)](https://www.typescriptlang.org/)
 [![License](https://img.shields.io/badge/License-Private-red?style=flat)]()
 
-### [🚀 **Coba Sekarang / Try Now**](https://vbl.eproject.tech)
+### [🚀 **Coba Sekarang / Try Now**](https://vbl.cangkir.tech)
 
 </div>
 
@@ -319,7 +319,7 @@ VBL mendukung **bilingual** (dwibahasa):
 ### Untuk Pengguna / For Users
 
 1. Buka browser (Chrome, Firefox, Safari, atau Edge)
-2. Kunjungi: **[https://vbl.eproject.tech](https://vbl.eproject.tech)**
+2. Kunjungi: **[https://vbl.cangkir.tech](https://vbl.cangkir.tech)**
 3. Tidak perlu registrasi atau login
 4. Mulai merakit rangkaian Anda!
 
@@ -546,7 +546,7 @@ For professional circuit design, use tools like LTSpice, Proteus, or Multisim.
 
 **Project by:** Cangkir  
 **Website:** [https://cangkir.tech](https://cangkir.tech)  
-**Live App:** [https://vbl.eproject.tech](https://vbl.eproject.tech)
+**Live App:** [https://vbl.cangkir.tech](https://vbl.cangkir.tech)
 
 ---
 
